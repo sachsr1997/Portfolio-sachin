@@ -1,0 +1,16 @@
+To rund of the integer
+	round(sum(attribute):: numeric, precision)
+	:: numeric will keep the value as numeric else it will become string type we can t use in the compuattion.
+	precision--> 2 rounded to 2 digit.
+	
+Inner join
+	Matched records from bath the table.
+Left join
+	inner join + unpaired records from the left table 
+Right join
+	inner join + Unpaired records from the right table.
+Full outr join
+	Left join + right join or we can also say
+	left join union all right join 
+	basically we use this when we want tp get all the records from bath the table.
+	
